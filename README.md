@@ -28,8 +28,8 @@ To analyze Blinkit sales data, understand outlet performance, identify sales tre
 
 ## 📁 Project Files
 
-- 📊 [Download Power BI Dashboard](./Blinkit_Sales_Analysis.pbix.pbix)
-- 🖼️ [View Dashboard Screenshot](./Blinkit_Dashboard.webp.png)
+- 📊(./Blinkit_Sales_Analysis.pbix.pbix)
+- 🖼️(./Blinkit_Dashboard.webp.png)
 
 ## Author
 Bhargavi Thoguru
